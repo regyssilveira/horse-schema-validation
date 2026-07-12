@@ -1,0 +1,45 @@
+# Boss package manager dependencies
+modules/
+boss-lock.json
+
+# Delphi compiled units
+*.dcu
+*.ddp
+*.local
+*.identcache
+*.projlocal
+*.tvsconfig
+*.~*
+*.map
+*.dbg
+*.rsm
+*.dof
+
+# Delphi IDE configurations (personal layouts)
+*.dsk
+*.stat
+
+# Delphi history directories
+__history/
+
+# Lazarus compiled units and project files
+*.o
+*.ppu
+*.rst
+*.lrt
+*.or
+*.compiled
+lib/
+backup/
+
+# Output binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+/bin/
+
+# Temporary / OS files
+Thumbs.db
+.DS_Store

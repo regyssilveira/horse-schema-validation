@@ -1,0 +1,11 @@
+{
+  "name": "tests-schema-validation",
+  "description": "Tests for horse-schema-validation middleware",
+  "version": "1.0.0",
+  "homepage": "https://github.com/regyssilveira/horse-schema-validation",
+  "license": "MIT",
+  "dependencies": {
+    "github.com/hashload/horse": "^3.1.0",
+    "github.com/viniciussanchez/RESTRequest4Delphi": "master"
+  }
+}

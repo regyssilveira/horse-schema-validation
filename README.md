@@ -124,3 +124,9 @@ boss install
 dcc32.exe -E. -I..\src;modules\horse\src;modules\RESTRequest4Delphi\src -U..\src;modules\horse\src;modules\RESTRequest4Delphi\src;"C:\Program Files (x86)\Embarcadero\Studio\23.0\lib\win32\release" -NSSystem;Winapi Tests.dpr
 .\Tests.exe
 ```
+
+---
+
+## 📄 Licença
+
+Este projeto está licenciado sob a [Apache License 2.0](LICENSE).

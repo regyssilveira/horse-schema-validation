@@ -1,11 +1,12 @@
 {
-	"name": "horse-schema-validation",
-	"description": "Middleware de validação de esquemas de dados de entrada (JSON Schema) para o framework Horse",
-	"version": "1.0.0",
-	"homepage": "https://github.com/regyssilveira/horse-schema-validation",
-	"mainsrc": "src/",
-	"projects": [],
-	"dependencies": {
-		"github.com/hashload/horse": "^3.1.0"
-	}
+  "name": "horse-schema-validation",
+  "description": "Middleware de validação de esquemas de dados de entrada (JSON Schema) para o framework Horse",
+  "version": "1.0.0",
+  "homepage": "https://github.com/regyssilveira/horse-schema-validation",
+  "mainsrc": "src/",
+  "projects": [],
+  "dependencies": {
+    "github.com/hashload/horse": "^3.1.0"
+  },
+  "license": "Apache-2.0"
 }
